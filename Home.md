@@ -1,5 +1,4 @@
-```markdown
-# REChain Core Ultra Wiki
+REChain Core Ultra Wiki
 
 ![REChain Logo](https://images.openai.com/thumbnails/url/QWbb13icu1mUUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw4pSw0qSUzxzig0rvQIMi0yDUsvyA1OjcopMk_1yssuSHHzzYnwD7fMNjdOMQnMDAgzLsrRdXNOCkpRKwYA5hUpjg)
 
@@ -35,8 +34,6 @@ The **Core** repository includes:
 ## 🏗️ Architecture Overview
 
 ### 1. High-Level Architecture
-
-```
 
 ┌───────────────────────────────┐
 │         Frontend DApps        │
